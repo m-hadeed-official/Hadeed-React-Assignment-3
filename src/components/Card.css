@@ -1,0 +1,70 @@
+.card {
+  background-color: rgb(255, 255, 255);
+  color: rgb(8, 20, 74);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 10px 15px;
+  border-radius: 10px;
+  width: clamp(280px, 100%, 400px);
+  box-shadow:
+    5px 5px 5px rgba(104, 130, 248, 0.323),
+    -5px -5px 5px rgba(255, 129, 83, 0.34);
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+  transition:
+    transform 1s,
+    opacity 1s;
+}
+.card:hover {
+  transform: scale(1.06);
+  opacity: 1 !important;
+}
+
+.card-info {
+  display: flex;
+  flex-flow: column;
+  gap: 10px;
+}
+
+.description-sec {
+  display: flex;
+  flex-flow: column;
+  gap: 10px;
+  padding-inline: 10px;
+}
+
+.card-img-sec {
+  overflow: hidden;
+  border-radius: 20px;
+}
+.card-image {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.card-title {
+  color: rgb(255, 68, 0);
+  max-height: 2lh;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+.card-description {
+  max-height: 3lh;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+
+.card-button {
+  margin-top: 20px;
+  padding: 10px 9px;
+  border: none;
+  background-color: orangered;
+  color: white;
+  font-size: 1.2rem;
+
+  border-radius: 10px;
+}
+.card-button:hover {
+  background-color: rgba(255, 68, 0, 0.279);
+  color: orangered;
+}

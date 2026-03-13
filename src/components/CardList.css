@@ -1,0 +1,13 @@
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+  width: clamp(300px, 80%, 1440px);
+  margin: auto;
+  justify-items: center;
+  padding: 20px 0;
+}
+
+.card-container .card {
+  opacity: 0.8;
+}
